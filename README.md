@@ -11,6 +11,8 @@ Founder of Separik — a marketplace for second-hand university books on Telegra
 **Projects**
 
 - [Separik](https://separik.com) — second-hand university books, passed on to the next student
+- [GistAtlas](https://github.com/mobin1384at/GistAtlas) — evidence-backed codebase intelligence for coding agents, with a bilingual English/Persian project atlas for owners
+- [UI/UX Super Orchestrator](https://github.com/mobin1384at/ui-ux-super-orchestrator) — an open Agent Skill for task-specific interfaces, Persian RTL design and browser-verified user flows
 - [Motion-studios](https://github.com/mobin1384at/Motion-studios) — an agent skill that turns a coding agent into a motion-graphics studio
 
 ---
